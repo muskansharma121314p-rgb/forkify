@@ -207,11 +207,11 @@
       });
     }
   }
-})({"3cF9g":[function(require,module,exports,__globalThis) {
+})({"2Qo2n":[function(require,module,exports,__globalThis) {
 var global = arguments[3];
 var HMR_HOST = null;
 var HMR_PORT = null;
-var HMR_SERVER_PORT = 1234;
+var HMR_SERVER_PORT = 53339;
 var HMR_SECURE = false;
 var HMR_ENV_HASH = "439701173a9199ea";
 var HMR_USE_SSE = false;
@@ -3433,6 +3433,6 @@ class AddRecipeView extends (0, _viewJsDefault.default) {
 }
 exports.default = new AddRecipeView();
 
-},{"./View.js":"l0Asn","url:../../img/icons.svg":"apwnT","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}]},["3cF9g","dGopa"], "dGopa", "parcelRequire3a11", {}, "./", "/")
+},{"./View.js":"l0Asn","url:../../img/icons.svg":"apwnT","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}]},["2Qo2n","dGopa"], "dGopa", "parcelRequire3a11", {}, "./", "/")
 
 //# sourceMappingURL=starter.7c28844b.js.map
